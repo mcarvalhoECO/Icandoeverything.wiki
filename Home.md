@@ -1,4 +1,2 @@
-![](http://fscomps.fotosearch.com/compc/CSP/CSP556/k5566181.jpg)Welcome to the Icandoeverything wiki!
-
-http://fscomps.fotosearch.com/compc/CSP/CSP556/k5566181.jpg
+![](https://postimg.org/image/6sjv0x441/)
 Thiago gosta de pinto
